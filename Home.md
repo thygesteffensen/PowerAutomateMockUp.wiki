@@ -1,3 +1,5 @@
 Welcome to the PowerAutomateMockUp wiki!
 
-I'm looking into autogenerating a wiki or Jekyll site based on XML comments in code, but I cannot find something which is easy to set up.
+I you have any questions, then reach out here in the issues or discussion. If you find any errors, typos or you want to contribute - please make an issue or pull request 🚀
+
+ 
