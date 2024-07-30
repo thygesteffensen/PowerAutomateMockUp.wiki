@@ -12,6 +12,9 @@ The following business process could be implemented in a flow: Whenever a Lead i
 
 This is a straight forward flow, also seen in `Samples/MinimalSample`. Even though it is straightforward, it could be implemented in many different ways, all resulting in the desired output: that the Lead is getting a welcome e-mail.
 
+Thus, the test for this flow would be that the Lead is receiving an e-mail with the desired text, or in other words: That the e-mail mock connector have registered a sent e-mail.
+
+See more in Actions/Connectors and more
 
 ## Getting started
 
