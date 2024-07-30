@@ -1,8 +1,16 @@
-## Disclaimer
+There are many ways to conduct testing and unit testing. To get the most out of Power Automate Mock Up with minimal effort and less resilience for refactoring I propose the following testing tactic. 
 
-When using Power Automate Mock Up, each flow should be considered as a unit, and not each action on said flow. Assertion should be made on affects of outside systems rather than the output, since most flows don't output the "important" stuff.
+* Look at the entire flow as a unit.
+* Assert on the changes of the outside systems, such as Dataverse, SharePoint or that a message have been posted in Teams.
+* Don't assert or expect certain actions to be present or execute.
 
-E.g., a flow could be set up to e-mail the lead responsible, when said lead enters a new phase. This flow would be triggered by a change in dataverse and the assertion would be that an e-mail is sent. How it constructs or sends the e-mail should not matter, only that the e-mail is sent and maybe the content of the e-mail, the recipient or maybe the subject. 
+This way, the tests will not change, even if the flow have been refactored or in any way modified, then the only fail if the flow is no longer fulfilling its purpose.
+
+E.g.,
+
+The following business process could be implemented in a flow: Whenever a Lead is created, send an welcome e-mail to the Lead.
+
+This is a straight forward flow, also seen in `Samples/MinimalSample`. Even though it is straightforward, it could be implemented in many different ways, all resulting in the desired output: that the Lead is getting a welcome e-mail.
 
 
 ## Getting started
